@@ -692,4 +692,11 @@
   <block id="ae836161166cd65fe60409dc6cb172a7" category="paragraph">Im rechten Bereich eines Systems von Google Cloud NetApp Volumes können Sie dessen Volumes anzeigen und das System über die NetApp Console aufrufen.</block>
   <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">26. November 2026</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Unterstützung für den Schutz von Volumes in der Region Azure China North 3*: ONTAP Volumes können jetzt in Azure Blob Storage in der Region Azure China North 3 (21Vianet) gesichert werden. Diese Unterstützung gilt sowohl für Cloud Volumes ONTAP als auch für lokale ONTAP Systeme. Die Regionen Commercial Azure und Azure Government bleiben unverändert.</block>
+  <block id="07c9285469e0d412a015459c6b074028" category="paragraph">Diese Verbesserungen unterstützen die Erstellung von Volumes.</block>
+  <block id="db06a32f142ac68946cbfe43e40ea5c6" category="section-title">Erstellung eines Volumes auf einem Flex Unified Storage Pool</block>
+  <block id="60bd5f76d18d8f119896e7df8d58aaa0" category="paragraph">Im Volumes Explorer können Sie ein Volume in einem Storage-Pool von Ready Flex Unified ONTAP erstellen. Damit können Sie Storage einrichten, ohne die ONTAP CLI oder die REST API zu verwenden.</block>
+  <block id="bbed5b5f279448ff3707f24b0ddb68ca" category="paragraph">Zur Auswahl stehen Dateizugriff oder Blockzugriff. Blockzugriff ist nicht verfügbar, wenn große Volumes für den Storage Pool aktiviert sind.</block>
+  <block id="168ef99913caccd5df9ddbfce408f0b5" category="paragraph">Die Erstellung des Volumes wird auch nach dem Verlassen der Seite fortgesetzt. Wenn die Erstellung fehlschlägt, wird der Fehler in Tracker angezeigt.</block>
+  <block id="12a1786882105e20526753ae3c176f5b" category="paragraph"><block ref="12a1786882105e20526753ae3c176f5b" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">27. November 2026</block>
 </blocks>
