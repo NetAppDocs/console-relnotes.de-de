@@ -713,4 +713,10 @@
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">In dieser Version führt NetApp Backup and Recovery die folgende Verbesserung für Kubernetes-Workloads ein:</block>
   <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*GA-Unterstützung für physisch bzw. logisch isolierte Ressourcen*: Wenn Sie NetApp Backup and Recovery in einem lokalen Deployment von NetApp Console ausführen, können Sie physisch bzw. logisch isolierte Kubernetes-Ressourcen identifizieren, schützen und wiederherstellen. Diese Funktion befindet sich nicht mehr in der Vorschau und ist jetzt für diese Version allgemein verfügbar.</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">01. Dezember 2026</block>
+  <block id="eee7a138fe486c746b8a9421d0174abe" category="doc">NetApp Console lokaler Support</block>
+  <block id="adf610fb78d8199f9d7378a45430b055" category="paragraph">NetApp Disaster Recovery wird jetzt mit NetApp Console local unterstützt. NetApp Console local wird in Ihrer eigenen Infrastruktur ausgeführt, sodass Ihr Team Deployment, Konnektivität und den täglichen Betrieb kontrolliert.</block>
+  <block id="a08e1772db6b0ffd119a11de453463ad" category="paragraph">Mit NetApp Console local können Sie Disaster Recovery von On-Premises zu On-Premises durchführen, ohne einen Console Agent einsetzen zu müssen.</block>
+  <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">NetApp Console lokal installieren</block>
+  <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">Informationen zur Disaster Recovery</block>
+  <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">Informationen für den Einstieg in NetApp Console local finden Sie unter <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>. Spezifische Anforderungen für Disaster Recovery finden Sie unter <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>.</block>
 </blocks>
