@@ -718,7 +718,6 @@
   <block id="1576c230e975b1cc84b8464d8c0285f2" category="inline-link-macro">NetApp Console lokal installieren</block>
   <block id="8046030f8008aef6c34bd885054082ba" category="inline-link-macro">Informationen zur Disaster Recovery</block>
   <block id="fa00def292d72c31ad27b5430afafb25" category="paragraph">Informationen für den Einstieg in NetApp Console local finden Sie unter <block ref="7126962adebc2485c9fcbb16419c1980" category="inline-link-macro-rx"></block>. Spezifische Anforderungen für Disaster Recovery finden Sie unter <block ref="1948f81ffde2193cd3cf139909674067" category="inline-link-macro-rx"></block>.</block>
-  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">Die Funktion „Virtual Machine“ wird im Digital Advisor im Januar 2027 als veraltet markiert.</block>
-  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">In General Availability (GA) unterstützte Oracle Database Workloads</block>
-  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Die Unterstützung für Oracle Database Workloads befindet sich nicht mehr im Preview-Status und ist nun in NetApp Backup and Recovery allgemein verfügbar (GA).</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">Oracle Database workloads supported in General Availability (GA)</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Database workload support is no longer in Preview status, and is now generally available (GA) in NetApp Backup and Recovery.</block>
 </blocks>
