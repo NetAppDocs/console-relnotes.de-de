@@ -7,6 +7,6 @@
 [[deprecation-notice-for-virtual-machine]]
 === Hinweis zur Einstellung der virtuellen Maschine
 
-Die Funktion „Virtuelle Maschine“ wird im Digital Advisor im Oktober 2026 eingestellt.
+Die Funktion „Virtual Machine“ wird im Digital Advisor im Januar 2027 als veraltet markiert.
 
 Bei Fragen oder zum Teilen von Feedback mailto:ng-activeiq-feedback@netapp.com[wenden Sie sich an das Active IQ Team].
