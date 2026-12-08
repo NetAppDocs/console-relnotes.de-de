@@ -75,76 +75,56 @@ Für OCI NetApp Storage Service sind die folgenden Erweiterungen verfügbar.
 
 
 
-==== Erstellung einer Storage VM für einen OCI NSS Storage-Pool
+==== Storage Pool-Erweiterungen
 
-In Workload Factory kann jetzt auf der Ressourcenseite eines OCI NSS-Speicherpools eine Storage VM erstellt werden. Dazu werden ein Name, ein Passwort für den  `vsadmin`Benutzer und der Sicherheitsstil des Root-Volumes eingegeben; optional können Tags hinzugefügt werden. Hat Workload Factory den schreibgeschützten ONTAP Benutzer für den Storage-Pool erstellt, erstellt sie auch den schreibgeschützten Benutzer für die neue Storage VM. Für diese Aufgabe sind Anmeldeinformationen mit der Berechtigungsrichtlinie _Erstellung und Löschung_ erforderlich.
+Sie können jetzt auf der Ressourcenseite in Workload Factory eine Storage-VM für einen OCI NSS-Speicherpool erstellen und im Inventar Speicherpool-Tags hinzufügen, bearbeiten und entfernen, um Ihre Ressourcen zu kategorisieren. Außerdem können Sie die SSD-Storage-Kapazität eines Speicherpools manuell erhöhen, wenn die Nutzung Ihren Schwellenwert überschreitet, oder sie reduzieren, um Kosten zu sparen, wenn Sie die Kapazität nicht mehr benötigen. Um die manuelle Überwachung von Inodes zu vermeiden, können Sie diese automatisch von Workload Factory managen lassen.
 
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["Informationen zum Erstellen einer Storage-VM"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-storage-vm.html["Informationen zum Erstellen einer Storage-VM"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["Informationen zum Managen von Storage-Pool-Tags"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["Anleitung zum Managen der Storage-Pool-Kapazität und der Inodes"]
 
-
-
-==== OCI NSS Storage-Pool-Tags managen
-
-Sie können jetzt im Inventar Tags für einen OCI NSS Storage Pool hinzufügen, bearbeiten und entfernen, um Ihre Ressourcen zu kategorisieren. Für diese Aufgabe sind Anmeldeinformationen mit der Berechtigungsrichtlinie _Operations and remediation_ erforderlich.
-
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-system-settings.html["Informationen zum Managen von Storage-Pool-Tags"]
-
-
-
-==== SSD-Kapazität für einen OCI NSS Storage-Pool anpassen
-
-Sie können die SSD-Storage-Kapazität eines OCI NSS Storage Pools nun manuell erhöhen, wenn die Nutzung Ihren Schwellenwert überschreitet, oder sie reduzieren, um Kosten zu sparen, wenn Sie die Kapazität nicht mehr benötigen. Für diese Aufgabe sind Anmeldeinformationen mit der Berechtigungsrichtlinie _Operations and remediation_ erforderlich.
-
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["Informationen zum Anpassen der Kapazität des Storage-Pools"]
-
-
-
-==== Automatisches Inode-Management für OCI NSS Storage Pools
-
-Die Inodes der Volumes können jetzt von Workload Factory automatisch gemanagt werden, sodass sie nicht mehr manuell überwacht werden müssen. Workload Factory scannt den Storage-Pool alle 30 Minuten. Die automatische Inode-Verwaltung erhöht die Anzahl der Inodes (Dateien) pro Volume bis zum zulässigen Grenzwert, basierend auf dem von Ihnen festgelegten Warnschwellenwert, der Schwellenwerterhöhung und der inkrementellen Erhöhung.
-
-Für diese Funktion sind ein Link und Anmeldeinformationen mit der Berechtigungsrichtlinie _Operations and remediation_ erforderlich.
-
-link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-storage-pool-capacity.html["Informationen zum Aktivieren der automatischen Inode-Verwaltung"]
 
 
 
 ==== Erstellen, Anzeigen und Löschen von OCI NSS Volumes
 
-Im Volumes explorer in Workload Factory können jetzt OCI NSS Volumes erstellt, angezeigt und gelöscht werden. Beim Erstellen eines Volumes werden die Storage VM, der Volume-Stil, die Größe und der Dateizugriff (NFS, SMB/CIFS oder beides) oder der Blockzugriff (iSCSI) ausgewählt sowie die Storage-Effizienz, die Snapshot-Richtlinie und die Tiering-Richtlinie festgelegt. Ein Volume kann geöffnet werden, um seine Details anzuzeigen, und der Mount-Befehl kann kopiert werden, um das Volume auf einem NFS-Client oder als SMB/CIFS-Freigabe einzubinden. Zum Erstellen und Löschen von Volumes sind Anmeldeinformationen mit der Berechtigungsrichtlinie _Creation and deletion_ erforderlich.
+Im Volumes explorer in Workload Factory können Sie jetzt OCI NSS Volumes erstellen und löschen sowie Volumedetails anzeigen.
 
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/create-volume.html["Informationen zum Erstellen eines Volumens"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/view-volume-details.html["Anzeigen von Volumendetails"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["Informationen zum Anzeigen des Mount-Befehls"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/delete-volume.html["Informationen zum Löschen eines Volumes"]
 
 
 
 
-==== Managen von OCI NSS Volume-Einstellungen und Kapazität
+==== OCI NSS Volumezugriff, Einstellungen und Kapazität managen
 
-Im Volumes explorer können Sie nun die folgenden Einstellungen für OCI NSS volumes managen. Für diese Aufgaben benötigen Sie Anmeldeinformationen mit der Berechtigungsrichtlinie _Operations and remediation_.
+Im Volumes explorer in Workload Factory können Sie nun die folgenden Einstellungen für OCI NSS Volumes managen.
 
 * *Volume-Einstellungen*: Workload ändern, Verbindungspunkte (Verbindungspfade) managen, Volume-Tags bearbeiten und Storage-Effizienz ein- oder ausschalten.
 * *Volume-Kapazität*: Mit *Volume-Kapazität* lässt sich die bereitgestellte Größe eines Volumes erhöhen oder verringern, oder Volume-Autogrow aktivieren, sodass das Volume automatisch bis zu einer maximalen Größe erweitert wird.
-* *Snapshot-Richtlinie*: Zuweisen oder Entfernen einer Snapshot-Richtlinie für ein Volume.
 * *Tiering-Richtlinie*: Änderung der Tiering-Richtlinie, die Daten zwischen dem SSD Storage-Tier und dem Kapazitätspool Storage-Tier verschiebt.
+* *Mount-Befehl anzeigen*: Ermitteln des Mount-Punkts für ein Volume, um das Volume als CIFS-Freigabe oder auf einem NFS-Client einzubinden.
 * *NFS-Exportrichtlinie*: Steuerung, welche NFS-Clients auf ein Volume zugreifen können und welche Zugriffsrechte sie haben.
 * *SMB/CIFS-Freigaben*: SMB/CIFS-Freigaben erstellen, ändern und löschen sowie steuern, welche Benutzer und Gruppen darauf zugreifen können.
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-settings.html["Informationen zum Managen von Volume-Einstellungen"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-volume-capacity.html["Informationen zum Managen der Volumenkapazität"]
-* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Zuweisen einer Snapshot-Richtlinie"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/change-tiering-policy.html["Informationen zum Ändern der Tiering-Richtlinie"]
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/access-data.html["Informationen zum Anzeigen des Mount-Befehls"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-nfs-export-policy.html["Informationen zum Managen der NFS-Exportrichtlinie"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-cifs-share.html["Informationen zum Managen von SMB/CIFS-Freigaben"]
 
 
 
 
-==== Klonen von OCI NSS Volumes und Aufteilen von Klonen
+==== Verbesserungen bei der Datensicherung
 
-Es kann nun ein OCI NSS Volume geklont werden, um für Tests eine Kopie zum lesen/schreiben zu erstellen, ohne Benutzern Zugriff auf Produktionsdaten zu geben. Wenn der Klon zu einem unabhängigen Volume werden soll, kann er von seinem übergeordneten Volume getrennt werden. Zum Klonen sind Anmeldedaten mit der Berechtigungsrichtlinie _Creation and deletion_ erforderlich.
+Sie können Ihre OCI NSS Volumes jetzt schützen, indem Sie eine Snapshot-Richtlinie zuweisen oder ein Volume in Workload Factory klonen.
 
+* *Snapshot-Richtlinie*: Zuweisen oder Entfernen einer Snapshot-Richtlinie für ein Volume.
+* *Volume-Klonen*: Beim Klonen eines Volumes wird zu Testzwecken eine lesen/schreiben-Kopie erstellt, ohne Benutzern Zugriff auf Produktionsdaten zu geben.
+* *Klonaufteilung*: Damit lässt sich ein geklontes Volume von seinem übergeordneten Volume trennen, wenn der Klon zu einem unabhängigen Volume werden soll.
+* link:https://docs.netapp.com/us-en/data-services-workloads/oci/manage-snapshot-policy.html["Zuweisen einer Snapshot-Richtlinie"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/clone-volume.html["Informationen zum Klonen eines Volumes"]
 * link:https://docs.netapp.com/us-en/data-services-workloads/oci/split-cloned-volume.html["Aufteilen eines geklonten Volumes"]
 
