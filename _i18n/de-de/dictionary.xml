@@ -744,51 +744,42 @@
   <block id="e98a8e79880e76af427cb5e2c419d610" category="paragraph"><block ref="e98a8e79880e76af427cb5e2c419d610" category="inline-link-macro-rx"></block></block>
   <block id="c0958d8c2ff7443c8127be9e654b5f79" category="paragraph">Sie können im Volumes Explorer ein Volume in einem Ready Flex Unified ONTAP Storage-Pool erstellen, um Storage einzurichten, ohne die ONTAP CLI oder die REST API zu verwenden.</block>
   <block id="2f41aecc905e88918d51891cf66c73ca" category="paragraph">Für OCI NetApp Storage Service sind die folgenden Erweiterungen verfügbar.</block>
-  <block id="a3d1ff8e9999762318268d1b4ba0b429" category="inline-link-macro">Informationen zum Erstellen einer Storage-VM</block>
-  <block id="0f23cadd4af19069d7687918f3e21ad0" category="paragraph"><block ref="0f23cadd4af19069d7687918f3e21ad0" category="inline-link-macro-rx"></block></block>
-  <block id="32ecc51ddff1386f0ac6df8abf13a7a2" category="inline-link-macro">Informationen zum Managen von Storage-Pool-Tags</block>
-  <block id="2fd756cf1a07d476bf8ac3382d53f473" category="paragraph"><block ref="2fd756cf1a07d476bf8ac3382d53f473" category="inline-link-macro-rx"></block></block>
   <block id="120337e726f740d154cd27ef461cb86d" category="section-title">Erstellen, Anzeigen und Löschen von OCI NSS Volumes</block>
-  <block id="2410d1e640833913d69daa0a0e025ad7" category="list-text"><block ref="2410d1e640833913d69daa0a0e025ad7" category="inline-link-macro-rx"></block></block>
-  <block id="22cf60459a25b93d83f8e9ca57499ffc" category="inline-link-macro">Anzeigen von Volumendetails</block>
-  <block id="7908f6576296fcdc3ac165a5fc859d14" category="list-text"><block ref="7908f6576296fcdc3ac165a5fc859d14" category="inline-link-macro-rx"></block></block>
-  <block id="bbec4dae27fca5786f50f21f6c409b7a" category="inline-link-macro">Informationen zum Anzeigen des Mount-Befehls</block>
-  <block id="03b8c27ae1c1f7a3c7760578ce6a60ac" category="list-text"><block ref="03b8c27ae1c1f7a3c7760578ce6a60ac" category="inline-link-macro-rx"></block></block>
-  <block id="6e213fdd4846d93f0ba2020096fd3c24" category="inline-link-macro">Informationen zum Löschen eines Volumes</block>
-  <block id="23255ff634a179e563e36f3d295a9cf7" category="list-text"><block ref="23255ff634a179e563e36f3d295a9cf7" category="inline-link-macro-rx"></block></block>
-  <block id="649bc9c2448b0145f24bea18e07b21c3" category="list-text">*Volume-Einstellungen*: Workload ändern, Verbindungspunkte (Verbindungspfade) managen, Volume-Tags bearbeiten und Storage-Effizienz ein- oder ausschalten.</block>
-  <block id="064046da22d41d026cd61ea7126bff46" category="list-text">*Volume-Kapazität*: Mit *Volume-Kapazität* lässt sich die bereitgestellte Größe eines Volumes erhöhen oder verringern, oder Volume-Autogrow aktivieren, sodass das Volume automatisch bis zu einer maximalen Größe erweitert wird.</block>
-  <block id="15c18e8871672785a51c88ae1cc6fc16" category="list-text">*Snapshot-Richtlinie*: Zuweisen oder Entfernen einer Snapshot-Richtlinie für ein Volume.</block>
-  <block id="1c6028061af46e1a07d3ded2af94863d" category="list-text">*Tiering-Richtlinie*: Änderung der Tiering-Richtlinie, die Daten zwischen dem SSD Storage-Tier und dem Kapazitätspool Storage-Tier verschiebt.</block>
-  <block id="a15ef3ce56336128da8fce551d8ecef4" category="list-text">*NFS-Exportrichtlinie*: Steuerung, welche NFS-Clients auf ein Volume zugreifen können und welche Zugriffsrechte sie haben.</block>
-  <block id="d44f340d404def9855371ff243666f02" category="list-text">*SMB/CIFS-Freigaben*: SMB/CIFS-Freigaben erstellen, ändern und löschen sowie steuern, welche Benutzer und Gruppen darauf zugreifen können.</block>
-  <block id="92f02644d31dcb70ce905a4dbd378efc" category="inline-link-macro">Informationen zum Managen von Volume-Einstellungen</block>
-  <block id="a8592fef93750877de2e7fc1df2d9d83" category="list-text"><block ref="a8592fef93750877de2e7fc1df2d9d83" category="inline-link-macro-rx"></block></block>
-  <block id="c8dacaf7612ebe66f2013beb0d6735d3" category="inline-link-macro">Informationen zum Managen der Volumenkapazität</block>
-  <block id="4f768ef5e32d4a5e4788091b98223055" category="list-text"><block ref="4f768ef5e32d4a5e4788091b98223055" category="inline-link-macro-rx"></block></block>
-  <block id="74bd818fbc8d5f935db12a1c36f5e61c" category="inline-link-macro">Zuweisen einer Snapshot-Richtlinie</block>
-  <block id="0b4bb4844dcdbd406be738a55055896f" category="list-text"><block ref="0b4bb4844dcdbd406be738a55055896f" category="inline-link-macro-rx"></block></block>
-  <block id="44acc1a19460b0e70179f202d9269aa6" category="inline-link-macro">Informationen zum Ändern der Tiering-Richtlinie</block>
-  <block id="09b7565b01b557e6ef486e7ab96736fd" category="list-text"><block ref="09b7565b01b557e6ef486e7ab96736fd" category="inline-link-macro-rx"></block></block>
-  <block id="d501c6ebc0a9765e7745cd8ba0eee847" category="inline-link-macro">Informationen zum Managen der NFS-Exportrichtlinie</block>
-  <block id="38d5dfe89072da5869a7f561531f8864" category="list-text"><block ref="38d5dfe89072da5869a7f561531f8864" category="inline-link-macro-rx"></block></block>
-  <block id="790c1f71a8933589923f22518d11b7cb" category="inline-link-macro">Informationen zum Managen von SMB/CIFS-Freigaben</block>
-  <block id="cfb4781a3f5af73da7344fbbb40a431e" category="list-text"><block ref="cfb4781a3f5af73da7344fbbb40a431e" category="inline-link-macro-rx"></block></block>
-  <block id="ceafd7c746c5edef48abb63a391ea415" category="inline-link-macro">Informationen zum Klonen eines Volumes</block>
-  <block id="e1b48e47a9741388411ed03cd0041632" category="list-text"><block ref="e1b48e47a9741388411ed03cd0041632" category="inline-link-macro-rx"></block></block>
-  <block id="4deb08b3cffe4ebe61f4cccf5139b7ec" category="inline-link-macro">Aufteilen eines geklonten Volumes</block>
-  <block id="fe68782113f57e26a59d5ca60296ec69" category="list-text"><block ref="fe68782113f57e26a59d5ca60296ec69" category="inline-link-macro-rx"></block></block>
   <block id="16ef3e8d982a97d345cbc704a86f0416" category="section-title">Storage Pool-Erweiterungen</block>
   <block id="0d594aa42382c8b623e621ef6db33b65" category="paragraph">Sie können jetzt auf der Ressourcenseite in Workload Factory eine Storage-VM für einen OCI NSS-Speicherpool erstellen und im Inventar Speicherpool-Tags hinzufügen, bearbeiten und entfernen, um Ihre Ressourcen zu kategorisieren. Außerdem können Sie die SSD-Storage-Kapazität eines Speicherpools manuell erhöhen, wenn die Nutzung Ihren Schwellenwert überschreitet, oder sie reduzieren, um Kosten zu sparen, wenn Sie die Kapazität nicht mehr benötigen. Um die manuelle Überwachung von Inodes zu vermeiden, können Sie diese automatisch von Workload Factory managen lassen.</block>
-  <block id="92bf638247694f06b92806da3911108c" category="inline-link-macro">Anleitung zum Managen der Storage-Pool-Kapazität und der Inodes</block>
-  <block id="4ebab1c2d77137ea143a63f94f8045c8" category="list-text"><block ref="4ebab1c2d77137ea143a63f94f8045c8" category="inline-link-macro-rx"></block></block>
   <block id="f424401b4d76d366be6ca557e2b898d9" category="paragraph">Im Volumes explorer in Workload Factory können Sie jetzt OCI NSS Volumes erstellen und löschen sowie Volumedetails anzeigen.</block>
   <block id="c85ca0179a4bc342cff164601ef2b928" category="section-title">OCI NSS Volumezugriff, Einstellungen und Kapazität managen</block>
-  <block id="d79f2e6a9ee153f7760b3bc89043aaaa" category="paragraph">Im Volumes explorer in Workload Factory können Sie nun die folgenden Einstellungen für OCI NSS Volumes managen.</block>
-  <block id="030e2ab7ba9d4656e491808039f7f8c7" category="list-text">*Mount-Befehl anzeigen*: Ermitteln des Mount-Punkts für ein Volume, um das Volume als CIFS-Freigabe oder auf einem NFS-Client einzubinden.</block>
   <block id="d2d40d9589bc0006ef3df0199edcc583" category="section-title">Verbesserungen bei der Datensicherung</block>
   <block id="b6567779c58d90201dc4a27329076160" category="paragraph">Sie können Ihre OCI NSS Volumes jetzt schützen, indem Sie eine Snapshot-Richtlinie zuweisen oder ein Volume in Workload Factory klonen.</block>
-  <block id="5ac0b1132a792ee94b033cc2f5c98668" category="list-text">*Volume-Klonen*: Beim Klonen eines Volumes wird zu Testzwecken eine lesen/schreiben-Kopie erstellt, ohne Benutzern Zugriff auf Produktionsdaten zu geben.</block>
-  <block id="4bc34b7a81efe4e4b845c865648ac72a" category="list-text">*Klonaufteilung*: Damit lässt sich ein geklontes Volume von seinem übergeordneten Volume trennen, wenn der Klon zu einem unabhängigen Volume werden soll.</block>
   <block id="b2657a761f8e49e76ff5e50e521838dc" category="list-text">*GA-Support für physisch bzw. logisch isolierte Ressourcen*: Wenn Sie NetApp Backup and Recovery in NetApp Console im lokalen Deployment ausführen, können Sie physisch bzw. logisch isolierte Kubernetes-Ressourcen identifizieren, schützen und wiederherstellen. Diese Funktion ist nicht mehr in der Vorschau und ist jetzt für diese Version allgemein verfügbar.</block>
+  <block id="8272f5b23e79d0ee33bd5151dcddc454" category="inline-link-macro">Eine Storage VM erstellen</block>
+  <block id="874f3aadcc9db6b57f508d621e5629af" category="list-text"><block ref="874f3aadcc9db6b57f508d621e5629af" category="inline-link-macro-rx"></block></block>
+  <block id="8b6714144e818d8e9605b362685bcd2b" category="inline-link-macro">Storage-Pool-Tags managen</block>
+  <block id="9e4684f4556381284008470e9766a6f6" category="list-text"><block ref="9e4684f4556381284008470e9766a6f6" category="inline-link-macro-rx"></block></block>
+  <block id="c1b2eeb6111a978d99988c8b40b18274" category="inline-link-macro">Kapazität und Inodes des Storage-Pools verwalten</block>
+  <block id="469dbac9e7841ef15220bf1380cf52c8" category="list-text"><block ref="469dbac9e7841ef15220bf1380cf52c8" category="inline-link-macro-rx"></block></block>
+  <block id="dc88dce8ec264777b2f90ec0af744f43" category="inline-link-macro">Erstellen Sie ein Volumen</block>
+  <block id="f5d249957dcca16cb894a647715952ed" category="list-text"><block ref="f5d249957dcca16cb894a647715952ed" category="inline-link-macro-rx"></block></block>
+  <block id="ec4fc4cb1b37373b785aaee6062cfec7" category="inline-link-macro">Volumendetails anzeigen</block>
+  <block id="1f8252425a6f0fadc987869c6d785e1b" category="list-text"><block ref="1f8252425a6f0fadc987869c6d785e1b" category="inline-link-macro-rx"></block></block>
+  <block id="8e9a64bda9d21f945b6489df2e7946e1" category="inline-link-macro">Ein Volume löschen</block>
+  <block id="ce99addc9d1245d0c80fdf77ddc8969f" category="list-text"><block ref="ce99addc9d1245d0c80fdf77ddc8969f" category="inline-link-macro-rx"></block></block>
+  <block id="b2f20f252c5e45955c623822718e5297" category="paragraph">Sie können nun die folgenden Einstellungen für OCI NSS Volumes im Volumes Explorer in Workload Factory managen.</block>
+  <block id="33979f75716b85bb061cad70c4909cc0" category="inline-link-macro">Volume-Einstellungen</block>
+  <block id="356cd6393d9952490b59fcf4447511f6" category="list-text"><block ref="7f4044c1b77efbd44d44524c8bfa33dc" category="inline-link-macro-rx"></block>: die Arbeitslast ändern, Mount-Punkte (Verbindungspfade) managen, Volume-Tags bearbeiten und die Storage-Effizienz ein- oder ausschalten.</block>
+  <block id="5d8bdae6b2483b4c4c9fa1dde086e0ca" category="inline-link-macro">Volumenkapazität</block>
+  <block id="87a04e367cb65e347d3de5fd229a087c" category="list-text"><block ref="66c67ebe12251c17804e0c75c37114cf" category="inline-link-macro-rx"></block>: die bereitgestellte Größe eines Volumes erhöhen oder verringern oder Volume-Autogrow aktivieren, um das Volume automatisch bis zu einer maximalen Größe zu erweitern.</block>
+  <block id="fabea8658161c3de0e08742a1ab72c7e" category="inline-link-macro">Tiering-Richtlinie</block>
+  <block id="794f0b92b7a803941b526a0002c72232" category="list-text"><block ref="824529f6709d9163cd5eb569b87400ed" category="inline-link-macro-rx"></block>: Änderung der Tiering-Richtlinie, die Daten zwischen dem SSD Storage-Tier und dem Capacity Pool Storage-Tier verschiebt.</block>
+  <block id="1b33973586b9faedf3a6dacf72eee6a8" category="inline-link-macro">Anzeigen des Mount-Befehls</block>
+  <block id="325179d9eab080ee22df5f1cf4cb5ae4" category="list-text"><block ref="ac989857fde87815a675aaf3b52a268b" category="inline-link-macro-rx"></block>: Ermitteln des Mountpunkts eines Volumes, um das Volume als CIFS-Freigabe oder auf einem NFS-Client zu mounten.</block>
+  <block id="544c0030ccacb01419d608f00b569e56" category="inline-link-macro">NFS-Exportrichtlinie</block>
+  <block id="8fb337ddb0d3c410f49a69f779bf385b" category="list-text"><block ref="51c6a3e880d2d83e4ca4ac3363446d12" category="inline-link-macro-rx"></block>: Steuerung, welche NFS-Clients auf ein Volume zugreifen können und welche Zugriffsrechte sie haben.</block>
+  <block id="8c1e70670bb563d3db48c77314de7ac2" category="inline-link-macro">SMB/CIFS Freigaben</block>
+  <block id="70d033b49d84c7747504a91fb13af265" category="list-text"><block ref="bddf99f2342a24d46715cb36dd94e6c4" category="inline-link-macro-rx"></block>: SMB/CIFS-Freigaben erstellen, ändern und löschen sowie steuern, welche Benutzer und Gruppen darauf zugreifen können.</block>
+  <block id="8e4e2f9a50d6df53289cad00904cd7c2" category="list-text"><block ref="58d9c324e175624f0928da9728925d5a" category="inline-link-macro-rx"></block>: Zuweisen oder Entfernen einer Snapshot-Richtlinie zu einem Volume.</block>
+  <block id="4a01107e2a00479e0aae8c8338a6e4df" category="inline-link-macro">Volumenklonierung</block>
+  <block id="ca360bf819aa6ed4af4c828124853b6b" category="list-text"><block ref="077823e964ad25bac0ad2209b8ceb829" category="inline-link-macro-rx"></block>: ein Volume zu klonen, um eine lesen/schreiben-Kopie davon für Testzwecke zu erstellen, ohne Benutzern Zugriff auf Produktionsdaten zu gewähren.</block>
+  <block id="c156cd3e836626a070577265a3143d9c" category="inline-link-macro">Klonaufteilung</block>
+  <block id="05bf36e92fdeb03e6664a26a81dbf95c" category="list-text"><block ref="371648013359928572d2f76c016eb17e" category="inline-link-macro-rx"></block>: Trennen eines geklonten Volume von seinem übergeordneten Volume, wenn der Klon zu einem unabhängigen Volume werden soll.</block>
 </blocks>
