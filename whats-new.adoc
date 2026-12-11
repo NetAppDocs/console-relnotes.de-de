@@ -172,7 +172,7 @@ link:https://docs.netapp.com/us-en/data-services-workloads/fsx-storage/configura
 
 ==== Erweiterungen für Google Cloud NetApp Volumes
 
-Diese Verbesserungen unterstützen die Erstellung von Volumes.
+Workload Factory beinhaltet nun die folgenden Verbesserungen zur Unterstützung beim Erstellen von Volumes.
 
 
 
